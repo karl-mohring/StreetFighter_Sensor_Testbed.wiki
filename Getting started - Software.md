@@ -4,6 +4,8 @@
 
 ### Setting up the environment
 
+### Build the code
+
 ### Upload the code
 
 #### USB
