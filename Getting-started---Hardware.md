@@ -22,8 +22,8 @@ Arduino Yun|$75|https://www.sparkfun.com/products/12053
 #### Reduced-function device
 Reduced-function devices just read the sensors and pass the data along without any processing or doing anything fancy. The lower amount of processing does not need an expensive platform, and can happily run on an Arduino Leonardo.
 
- Model   |Price   |Link
----|---|--
+Model|Price|Link
+---|---|---
 Arduino Leonardo|$6|http://www.ebay.com.au/itm/Original-Leonardo-R3-Pro-ATmega32U4-Micro-USB-Arduino-Compatible-Without-Cable-/201370958490?hash=item2ee2a4fa9a:g:0J4AAOSwyQtV5Xsh
 
 ___
@@ -32,12 +32,12 @@ ___
 The StreetFighter can fit any radio with the XBee socket using the UART pins.
 This socket gives some freedom in which technologies you can use. So far, all long-range transmissions are intended to be picked up by a fixed base station, though mesh networking is possible.
 
-Type  |Model   |Price   |Link
---|---|---|--
- ZigBee Mesh | XBee Pro S2B  |$41   | https://www.sparkfun.com/products/10421
-<s>loraWAN*|<s>LoRaWAN 868   |<s>$66   |  <s>https://www.cooking-hacks.com/lorawan-module-for-arduino-raspberry-pi-868-mhz-xbee-socket
-WiFi  |Xbee Wifi   |$44   |https://www.sparkfun.com/products/12571
-Bluetooth  | RN-41  |$30   |https://www.sparkfun.com/products/11600
+Type|Model|Price|Link
+---|---|---|---
+ZigBee Mesh|XBee Pro S2B|$41| https://www.sparkfun.com/products/10421
+<s>loraWAN*|<s>LoRaWAN 868|<s>$66|<s>https://www.cooking-hacks.com/lorawan-module-for-arduino-raspberry-pi-868-mhz-xbee-socket
+WiFi|Xbee Wifi|$44|https://www.sparkfun.com/products/12571
+Bluetooth|RN-41|$30|https://www.sparkfun.com/products/11600
 
 \* Some loraWAN devices need SPI, which is not yet compatible with the StreetFighter shield
 ___
@@ -45,19 +45,19 @@ ___
 Here's a complete list of the sensors used in our sensor platform.
 
 Type|Model|Price|Link
---|---|---|--
- Temperature |DS18B20|$10|https://www.sparkfun.com/products/11050
- Humidity|HIH-4030|$17|https://www.sparkfun.com/products/9569
-  Illuminance|BH1750FVI|$13|http://www.dfrobot.com/index.php?route=product/product&product_id=531
-  Noise|Freetronics MIC|$10   | http://www.freetronics.com.au/products/microphone-sound-input-module
- IR Temperature / Case Temperature |MLX90614-ACF| $27  |http://www.digikey.com.au/product-search/en?mpart=MLX90614ESF-ACF-000-TU&v=413
+---|---|---|---
+Temperature|DS18B20|$10|https://www.sparkfun.com/products/11050
+Humidity|HIH-4030|$17|https://www.sparkfun.com/products/9569
+Illuminance|BH1750FVI|$13|http://www.dfrobot.com/index.php?route=product/product&product_id=531
+Noise|Freetronics MIC|$10| http://www.freetronics.com.au/products/microphone-sound-input-module
+IR Temperature / Case Temperature|MLX90614-ACF|$27|http://www.digikey.com.au/product-search/en?mpart=MLX90614ESF-ACF-000-TU&v=413
   |   |   |
-  PIR Motion|HC-SR501 |$2-6|http://www.ebay.com.au/itm/10pcs-New-HC-SR501-IR-Pyroelectric-Infrared-PIR-Motion-Sensor-Detector-Module-/321432207186?_trksid=p2141725.m3641.l6368
-  Sonar|Maxbotix MB7066   |$115   |  http://www.maxbotix.com/Ultrasonic_Sensors/MB7066.htm
-  Lidar|<s>LidarLite  |<s>$120   |  No longer available
-  |   |   |
- Power consumption|30A Current Clamp   |$10   |  https://www.sparkfun.com/products/11005
- Real-time clock|DS1307|$15|https://www.sparkfun.com/products/12708
+PIR Motion|HC-SR501|$2-6|http://www.ebay.com.au/itm/10pcs-New-HC-SR501-IR-Pyroelectric-Infrared-PIR-Motion-Sensor-Detector-Module-/321432207186?_trksid=p2141725.m3641.l6368
+Sonar|Maxbotix MB7066|$115|http://www.maxbotix.com/Ultrasonic_Sensors/MB7066.htm
+Lidar|<s>LidarLite|<s>$120|No longer available
+|   |   |
+Power consumption|30A Current Clamp|$10|https://www.sparkfun.com/products/11005
+Real-time clock|DS1307|$15|https://www.sparkfun.com/products/12708
 
 ---
 ## PCB - Printed Circuit Board
@@ -67,33 +67,34 @@ ITEAD offers 10 circuit boards for $20 [on their online store.](https://www.itea
 
 Our shields were made with the following options:
 
-Option  |  Value
---|--
-Board size  | 10cm x 10cm
-PCB thickness  |  1.6mm
-Surface finish  |  HASL
-E-test  |  100%
-Copper thickness| 1oz
+Option|Value
+---|---
+Board size| 10cm x 10cm
+PCB thickness|1.6mm
+Surface finish|HASL
+E-test|100%
+Copper thickness|1oz
 
 The PCB files can be opened in EAGLE.
 ITEAD provide instructions on how to generate and upload the files needed to fabricate the circuit boards.
 
 #### PCB Components
 
-Component  |Package   |  Quantity
---|---|--
-2K2 Ohm Resistor| 1206 SMD| 1
-4K7 Ohm Resistor   |1206 SMD   |  3
+Component|Package|Quantity
+---|---|---
+2K2 Ohm Resistor|1206 SMD|1
+4K7 Ohm Resistor|1206 SMD|3
 10K Ohm Resistor|1206 SMD|6
 15K Ohm Resistor|1206 SMD|1
 75K Ohm Resistor|1206 SMD|3
-10uF Capacitor  |1206 SMD   |  5
+10uF Capacitor|1206 SMD|5
 BSS138 Transistor|SOT23|3
 FQP30N06L MOSFET|TO220V|1
 MCP6231RT OpAmp|SOT-5|1
-3.5mm Jack|Sparkfun Audio Jack| 1
-Breakaway headers| 0.1" x 40-pin| 1
+3.5mm Jack|Sparkfun Audio Jack|1
+Breakaway headers| 0.1" x 40-pin|1
 
+---
 ## Mounting
 
 Finally, 3D-printed mounts are used to secure the sensors to the street light luminaire. You can find them in the CAD folder. There are two types of files:
@@ -118,10 +119,10 @@ If you're lucky and/or brave enough to have your own 3D printer, you can slice a
 There aren't very many tricky parts to the print, so most configurations will be fine. Here's what we used:
 
 Option | Value
---|--
-Layer height  |  0.28mm
-Infill density  | 60%
-Material  | PLA
+---|---
+Layer height|0.28mm
+Infill density|60%
+Material|PLA
 
 ### Using a printing service (Shapeways)
 [Shapeways](http://www.shapeways.com/create) are a 3D printing service that allows you to upload 3D models and order prints.
