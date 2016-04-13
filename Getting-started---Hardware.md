@@ -14,10 +14,10 @@ Full-function devices use the Arduino Yun platform (or nearest alternative) to g
 - Python data processing and error checking
 
 
- Model   |Price   |Link
----|---|--
- Arduino Yun   |$75   |https://www.sparkfun.com/products/12053
-**OR** Seeeduino Cloud   |$50   |  http://www.seeedstudio.com/depot/Seeeduino-Cloud-Arduino-Yun-compatible-openWRT-controller-p-2123.html
+Model|Price|Link
+---|---|---
+Arduino Yun|$75|https://www.sparkfun.com/products/12053
+**OR** Seeeduino Cloud|$50|http://www.seeedstudio.com/depot/Seeeduino-Cloud-Arduino-Yun-compatible-openWRT-controller-p-2123.html
 
 #### Reduced-function device
 Reduced-function devices just read the sensors and pass the data along without any processing or doing anything fancy. The lower amount of processing does not need an expensive platform, and can happily run on an Arduino Leonardo.
