@@ -67,8 +67,6 @@ Real-time clock|DS1307|$15|https://www.sparkfun.com/products/12708
 ---
 ## PCB - Printed Circuit Board
 
-![Streetfighter shield](images/Streetfighter_shield.jpg)
-
 The StreetFighter shields were made using ITEAD's PCB fabrication service.
 ITEAD offers 10 circuit boards for $20 [on their online store.](https://www.itead.cc/open-pcb/pcb-prototyping/2layer-green-pcb-10cm-x-10cm-max.html)
 
@@ -84,6 +82,8 @@ Copper thickness|1oz
 
 The PCB files can be opened in EAGLE.
 ITEAD provide instructions on how to generate and upload the files needed to fabricate the circuit boards.
+
+![Streetfighter shield](images/Streetfighter_shield.jpg)
 
 #### PCB Components
 
