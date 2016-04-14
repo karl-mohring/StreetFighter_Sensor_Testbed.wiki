@@ -13,7 +13,7 @@ Full-function devices use the Arduino Yun platform (or nearest alternative) to g
 - SD card logging
 - Python data processing and error checking
 
-[[https://github.com/Leenix/StreetFighter_Sensor_Testbed.wiki/images/arduino_yun.jpg]]
+![](images/arduino_yun.jpg)
 
 Model|Price|Link
 ---|---|---
