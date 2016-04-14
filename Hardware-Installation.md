@@ -13,7 +13,7 @@ Full-function devices use the Arduino Yun platform (or nearest alternative) to g
 - SD card logging
 - Python data processing and error checking
 
-![Arduino Yun](images/Arduino_yun.jpg)
+![Arduino Yun](images/yun.jpg)
 
 Model|Price|Link
 ---|---|---
@@ -23,7 +23,7 @@ Arduino Yun|$75|https://www.sparkfun.com/products/12053
 #### Reduced-function device
 Reduced-function devices just read the sensors and pass the data along without any processing or doing anything fancy. The lower amount of processing does not need an expensive platform, and can happily run on an Arduino Leonardo.
 
-![Arduino Leonardo](images/ArduinoLeonardoFront_2_450px)
+![Arduino Leonardo](images/leo.jpg)
 
 Model|Price|Link
 ---|---|---
@@ -35,7 +35,7 @@ ___
 The StreetFighter can fit any radio with the XBee socket using the UART pins.
 This socket gives some freedom in which technologies you can use. So far, all long-range transmissions are intended to be picked up by a fixed base station, though mesh networking is possible.
 
-![XBee Zigbee Mesh](220px-XBee_Series_2_with_Whip_Antenna,_with_US_Quarter.jpg)
+![XBee Zigbee Mesh](images/xbee.jpg)
 
 Type|Model|Price|Link
 ---|---|---|---
@@ -67,7 +67,7 @@ Real-time clock|DS1307|$15|https://www.sparkfun.com/products/12708
 ---
 ## PCB - Printed Circuit Board
 
-![Streetfight shield](images/Streetfighter_shield.jpg)
+![Streetfighter shield](images/Streetfighter_shield.jpg)
 
 The StreetFighter shields were made using ITEAD's PCB fabrication service.
 ITEAD offers 10 circuit boards for $20 [on their online store.](https://www.itead.cc/open-pcb/pcb-prototyping/2layer-green-pcb-10cm-x-10cm-max.html)
@@ -134,7 +134,7 @@ Infill density|60%
 Material|PLA
 
 ### Using a printing service (Shapeways)
-![Shapeways](images/sw-logo-color.png)
+[![Shapeways](images/sw-logo-color.png)](http://www.shapeways.com/create)
 
 [Shapeways](http://www.shapeways.com/create) are a 3D printing service that allows you to upload 3D models and order prints.
 
