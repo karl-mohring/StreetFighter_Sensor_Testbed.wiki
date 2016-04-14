@@ -13,6 +13,7 @@ Full-function devices use the Arduino Yun platform (or nearest alternative) to g
 - SD card logging
 - Python data processing and error checking
 
+[[images/arduino_yun.jpg]]
 
 Model|Price|Link
 ---|---|---
@@ -21,6 +22,8 @@ Arduino Yun|$75|https://www.sparkfun.com/products/12053
 
 #### Reduced-function device
 Reduced-function devices just read the sensors and pass the data along without any processing or doing anything fancy. The lower amount of processing does not need an expensive platform, and can happily run on an Arduino Leonardo.
+
+[[images/ArduinoLeonardoFront_2_450px]]
 
 Model|Price|Link
 ---|---|---
@@ -31,6 +34,8 @@ ___
 
 The StreetFighter can fit any radio with the XBee socket using the UART pins.
 This socket gives some freedom in which technologies you can use. So far, all long-range transmissions are intended to be picked up by a fixed base station, though mesh networking is possible.
+
+[[220px-XBee_Series_2_with_Whip_Antenna,_with_US_Quarter.jpg]]
 
 Type|Model|Price|Link
 ---|---|---|---
@@ -61,6 +66,8 @@ Real-time clock|DS1307|$15|https://www.sparkfun.com/products/12708
 
 ---
 ## PCB - Printed Circuit Board
+
+[[images/Streetfighter_shield.jpg]]
 
 The StreetFighter shields were made using ITEAD's PCB fabrication service.
 ITEAD offers 10 circuit boards for $20 [on their online store.](https://www.itead.cc/open-pcb/pcb-prototyping/2layer-green-pcb-10cm-x-10cm-max.html)
@@ -103,6 +110,8 @@ Finally, 3D-printed mounts are used to secure the sensors to the street light lu
 - `STL` - Exported printable files
     - **ST**ereo-**L**ithography files are the standard format for 3D printing / 3D milling / 3D stuff in general
 
+[[images/printed_components.jpg]]
+
 There are 5 components available for printing:
 - Enviro-sensor mounting plate
 - Traffic sensor mounting plate
@@ -125,6 +134,8 @@ Infill density|60%
 Material|PLA
 
 ### Using a printing service (Shapeways)
+[[images/sw-logo-color.png]]
+
 [Shapeways](http://www.shapeways.com/create) are a 3D printing service that allows you to upload 3D models and order prints.
 
 Upload the STL files to their site using their ever-changing instructions and order away.
@@ -135,4 +146,6 @@ Their `Strong and Flexible` (nylon) plastic or `Acrylic` should be a suitable ma
 
 The file, `Luminaire mounting plates.SKP` contains all the 3D models in a single file.
 
-You can edit models to suit your own purposes, but keep in mind you'll need to download the `Sketchup STL` extension from SketchUp's internal Extension Warehouse to export the updated STL files. 
+You can edit models to suit your own purposes, but keep in mind you'll need to download the `Sketchup STL` extension from SketchUp's internal Extension Warehouse to export the updated STL files.
+
+[[images/sketchup_stl.jpg]]
