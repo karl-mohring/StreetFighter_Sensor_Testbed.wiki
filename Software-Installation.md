@@ -2,8 +2,6 @@
 
 If you're using a full-function device, you'll be running to 'layers' of code: the low-level Arduino code to interface with the sensors, and a high-level Python script on the Yun to collect, process, and store the collected data.
 
-![](https://create.arduino.cc/projecthub)
-
 ## Arduino Code
 The Arduino script used in this project uses [PlatformIO](http://platformio.org/), which provides automatic library fetching and cross-compiling for a bunch of different systems. If you're not satisfied by the stock Arduino IDE, I strongly suggest you give PlatformIO a try. The Atom integration is quite stable and easy to work with.
 
