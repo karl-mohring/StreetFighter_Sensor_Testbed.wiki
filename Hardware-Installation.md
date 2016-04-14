@@ -148,4 +148,4 @@ The file, `Luminaire mounting plates.SKP` contains all the 3D models in a single
 
 You can edit models to suit your own purposes, but keep in mind you'll need to download the `Sketchup STL` extension from SketchUp's internal Extension Warehouse to export the updated STL files.
 
-![Sketchup Extension Warehouse](images/sketchup_stl.jpg)
+![Sketchup Extension Warehouse](images/Sketchup_stl.jpg)
