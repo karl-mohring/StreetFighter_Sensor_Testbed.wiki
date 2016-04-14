@@ -1,11 +1,29 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Setting up the hardware](#setting-up-the-hardware)
+- [Shopping list](#shopping-list)
+	- [Hardware platform](#hardware-platform)
+		- [Full-function device](#full-function-device)
+		- [Reduced-function device](#reduced-function-device)
+	- [Long-range Transceiver](#long-range-transceiver)
+	- [Sensors](#sensors)
+- [PCB - Printed Circuit Board](#pcb-printed-circuit-board)
+		- [PCB Components](#pcb-components)
+- [Mounting](#mounting)
+	- [Printing the models on your own printer](#printing-the-models-on-your-own-printer)
+	- [Using a printing service (Shapeways)](#using-a-printing-service-shapeways)
+	- [Editing the files](#editing-the-files)
+
+<!-- /TOC -->
+
 # Setting up the hardware
 
 Street fighter has a lot of different components that need to be set up before you can start raking in the data. In particular, you'll need the sensors to actually grab the data, a circuit board to wire your sensors to, and finally a mounting bracket so your sensors have somewhere to sit.
 
-## Shopping list
+# Shopping list
 ---
-### Hardware platform
-#### Full-function device
+## Hardware platform
+### Full-function device
 The hardware platform for the Streetfighter was designed to be flexible on the Arduino platform.
 
 Full-function devices use the Arduino Yun platform (or nearest alternative) to give a few extra features, including:
@@ -20,7 +38,7 @@ Model|Price|Link
 Arduino Yun|$75|https://www.sparkfun.com/products/12053
 **OR** Seeeduino Cloud|$50|http://www.seeedstudio.com/depot/Seeeduino-Cloud-Arduino-Yun-compatible-openWRT-controller-p-2123.html
 
-#### Reduced-function device
+### Reduced-function device
 Reduced-function devices just read the sensors and pass the data along without any processing or doing anything fancy. The lower amount of processing does not need an expensive platform, and can happily run on an Arduino Leonardo.
 
 ![Arduino Leonardo](images/leo.jpg)
@@ -30,7 +48,7 @@ Model|Price|Link
 Arduino Leonardo|$6|http://www.ebay.com.au/itm/Original-Leonardo-R3-Pro-ATmega32U4-Micro-USB-Arduino-Compatible-Without-Cable-/201370958490?hash=item2ee2a4fa9a:g:0J4AAOSwyQtV5Xsh
 
 ___
-### Long-range Transceiver
+## Long-range Transceiver
 
 The StreetFighter can fit any radio with the XBee socket using the UART pins.
 This socket gives some freedom in which technologies you can use. So far, all long-range transmissions are intended to be picked up by a fixed base station, though mesh networking is possible.
@@ -46,7 +64,7 @@ Bluetooth|RN-41|$30|https://www.sparkfun.com/products/11600
 
 \* Some loraWAN devices need SPI, which is not yet compatible with the StreetFighter shield
 ___
-### Sensors
+## Sensors
 Here's a complete list of the sensors used in our sensor platform.
 
 Type|Model|Price|Link
@@ -65,7 +83,7 @@ Power consumption|30A Current Clamp|$10|https://www.sparkfun.com/products/11005
 Real-time clock|DS1307|$15|https://www.sparkfun.com/products/12708
 
 ---
-## PCB - Printed Circuit Board
+# PCB - Printed Circuit Board
 
 The StreetFighter shields were made using ITEAD's PCB fabrication service.
 ITEAD offers 10 circuit boards for $20 [on their online store.](https://www.itead.cc/open-pcb/pcb-prototyping/2layer-green-pcb-10cm-x-10cm-max.html)
@@ -85,7 +103,7 @@ ITEAD provide instructions on how to generate and upload the files needed to fab
 
 ![Streetfighter shield](images/Streetfighter_shield.jpg)
 
-#### PCB Components
+### PCB Components
 
 Component|Package|Quantity
 ---|---|---
@@ -102,7 +120,7 @@ MCP6231RT OpAmp|SOT-5|1
 Breakaway headers| 0.1" x 40-pin|1
 
 ---
-## Mounting
+# Mounting
 
 Finally, 3D-printed mounts are used to secure the sensors to the street light luminaire. You can find them in the CAD folder. There are two types of files:
 - `SKP` - The editable model files
@@ -122,7 +140,7 @@ There are 5 components available for printing:
 
 Now you just need to drag those files out into real-world objects that you can use. There are a few ways to do that.
 
-### Printing the models on your own printer
+## Printing the models on your own printer
 If you're lucky and/or brave enough to have your own 3D printer, you can slice and print the STL files on your own.
 
 There aren't very many tricky parts to the print, so most configurations will be fine. Here's what we used:
@@ -133,7 +151,7 @@ Layer height|0.28mm
 Infill density|60%
 Material|PLA
 
-### Using a printing service (Shapeways)
+## Using a printing service (Shapeways)
 [![Shapeways](images/sw-logo-color.png)](http://www.shapeways.com/create)
 
 [Shapeways](http://www.shapeways.com/create) are a 3D printing service that allows you to upload 3D models and order prints.
@@ -142,7 +160,7 @@ Upload the STL files to their site using their ever-changing instructions and or
 
 Their `Strong and Flexible` (nylon) plastic or `Acrylic` should be a suitable material choice. You can also get prints in metals, including Sterling Silver (if you really want).
 
-### Editing the files
+## Editing the files
 
 The file, `Luminaire mounting plates.SKP` contains all the 3D models in a single file.
 
