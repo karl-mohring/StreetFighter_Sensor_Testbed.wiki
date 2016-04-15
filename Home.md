@@ -1,5 +1,5 @@
 # Welcome to the StreetFighter Wiki
-![Lots of questions](images/know_your.jpg)
+![Lots of questions](images/Know_your.jpg)
 
 Project StreetFighter is an open-source, Arduino-based IoT platform for street light luminaires. Our solution is low-powered, lightweight, and can be mounted inside most luminaire housings.
 
