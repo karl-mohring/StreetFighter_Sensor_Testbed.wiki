@@ -13,10 +13,17 @@ The platform has been designed to be affordable so anyone from the biggest name 
 ---
 # More information
 ## [Project Features](Features)
+See what StreetFighter can do for you.
 ## [Sensor Packages](Sensor-packages)
+Have a look at the different sensor and feature options.
+
 ---
 # Make your own
 ## [Set up the Hardware](Hardware-Installation)
+Get all the parts together and wire them up.
 ## [Set up the software](Software-Installation)
+Configure the Yun for data logging.
+
 ---
 ## [About us](About-us)
+The faces behind the project.
