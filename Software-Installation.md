@@ -1,3 +1,16 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Setting up the Software](#setting-up-the-software)
+- [Arduino Code](#arduino-code)
+	- [Using PlatformIO to build the code](#using-platformio-to-build-the-code)
+	- [Using Arduino IDE to build the code](#using-arduino-ide-to-build-the-code)
+- [Arduino Yun only - Python Code](#arduino-yun-only-python-code)
+	- [Accessing the Yun-Arduino bridge](#accessing-the-yun-arduino-bridge)
+	- [Data collection script](#data-collection-script)
+	- [Yun Trick - Remote code uploading](#yun-trick-remote-code-uploading)
+
+<!-- /TOC -->
+
 # Setting up the Software
 
 If you're using a full-function device, you'll be running to 'layers' of code: the low-level Arduino code to interface with the sensors, and a high-level Python script on the Yun to collect, process, and store the collected data.

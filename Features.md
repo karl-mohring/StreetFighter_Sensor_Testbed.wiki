@@ -1,18 +1,15 @@
-# What is it?
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-![Installation](images/installation.jpg)
+- [Traffic Monitoring](#traffic-monitoring)
+- [Dimming](#dimming)
+- [Water level](#water-level)
+- [Environmental Sensing](#environmental-sensing)
+	- [Weather](#weather)
+	- [Walkability](#walkability)
+- [Lamp control and monitoring](#lamp-control-and-monitoring)
+- [WiFi](#wifi)
 
-Project StreetFighter is an open-source, Arduino-based IoT platform for street light luminaires. Our solution is low-powered, lightweight, and can be mounted inside most luminaire housings.
-
-You can find street lights wherever you look in most cities, which means StreetFighter can be installed anywhere and everywhere. The luminaire-mounted system provides the perfect vantage point for many exciting smart city applications, and generally just lets you know how your city is feeling.
-
-![Lots of questions](images/know_your.jpg)
-
-# Who can use StreetFighter?
-
-Streetfighter started off as an information-gathering tool for city planners and lighting utilities, but everyone can benefit from the information that the platform provides.
-
-The platform has been designed to be affordable so anyone from the biggest name companies to electronics hobbyists can make and use their own sensor kit.
+<!-- /TOC -->
 
 # Traffic Monitoring
 
