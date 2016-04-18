@@ -36,7 +36,7 @@ Most of the hard work is done already.
 
 ## Using Arduino IDE to build the code
 
-[![Arduino](images/Arduino_Logo.svg.png)](https://www.arduino.cc/en/Main/Software)
+[![Arduino](images/Arduino.png)](https://www.arduino.cc/en/Main/Software)
 
 The Arduino IDE is fine for building and uploading the code, but you'll need to grab the libraries yourself, which you can do using their inbuilt library manager.
 
