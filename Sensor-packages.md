@@ -27,6 +27,8 @@
 
 # Base Package
 
+![base](images/Arduino.png)
+
 The base package of StreetFighter has everything you need for adaptive lamp dimming and control. Motion detection provides a simple, yet effective way to detect foot and road traffic so your lamps can be dimmed in response to real-world events
 
 |Features
@@ -65,7 +67,10 @@ More information about the energy monitoring system used in this project can be 
 ## `Optional` Real-Time Clock
 It's a clock. Clocks are useful. An onboard time reference means you can run a lighting schedule and precisely time when events occur. While useful, the real-time clock is not required on every unit, as time information can be transmitted to the device using the transciever.
 
+---
 # Smart Profiling / Public Wifi
+
+![wifi](images/wifi.png)
 
 The smart profiling package listens to broadcasts by smart phones, smart watches, smart cars, smart fridges, smart shoes, and other smart things as a secondary method of providing traffic counts. The WiFi and Bluetooth signatures from these devices can also be fingerprinted to determine what kind of devices are around your sensor platform, which can be used for advertising purposes.
 
@@ -93,7 +98,10 @@ Bluetooth profiling operates in the same way, but is much less involved than WiF
 
 **The StreetFighter shield currently has a single XBee slot. Use of the Bluetooth Profiling function will disable long-range transmissions**
 
+---
 # Vehicle Counting
+
+![car](http://icons.iconarchive.com/icons/graphicloads/colorful-long-shadow/256/Car-icon.png)
 
 The motion detector does a fine job of letting you know if a road, footpath, or general area is being used, but sometimes you want a more accurate count. The Vehicle Counting package uses more precise sensors to detect traffic over single lanes or narrow areas.
 
@@ -116,7 +124,10 @@ Sonar will reflect off the surface of water and can indicate when a road is floo
 ## Parking
 Sonar and Lidar measure the distance from the sensor to an object, so they can tell when a vehicle is parked underneath the platform (unlike the motion sensor).
 
+---
 # Environmental
+
+![weather](images/Apps-Weather-icon.png)
 
 There's a lot of information about the world around us that can be plucked right out of the air. A weather station on every road (or every light) let's you know how the world feels outside.
 

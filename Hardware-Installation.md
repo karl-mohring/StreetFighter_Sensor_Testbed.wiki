@@ -8,11 +8,13 @@
 	- [Long-range Transceiver](#long-range-transceiver)
 	- [Sensors](#sensors)
 - [PCB - Printed Circuit Board](#pcb-printed-circuit-board)
-		- [PCB Components](#pcb-components)
+	- [PCB Components](#pcb-components)
+	- [Edit the PCB files](#edit-the-pcb-files)
 - [Mounting](#mounting)
 	- [Printing the models on your own printer](#printing-the-models-on-your-own-printer)
 	- [Using a printing service (Shapeways)](#using-a-printing-service-shapeways)
 	- [Editing the files](#editing-the-files)
+- [[Now you just need to set up the Yun](Software-Installation)](#now-you-just-need-to-set-up-the-yunsoftware-installation)
 
 <!-- /TOC -->
 
@@ -103,7 +105,7 @@ ITEAD provide instructions on how to generate and upload the files needed to fab
 
 ![Streetfighter shield](images/Streetfighter_shield.jpg)
 
-### PCB Components
+## PCB Components
 
 Component|Package|Quantity
 ---|---|---
@@ -118,6 +120,24 @@ FQP30N06L MOSFET|TO220V|1
 MCP6231RT OpAmp|SOT-5|1
 3.5mm Jack|Sparkfun Audio Jack|1
 Breakaway headers| 0.1" x 40-pin|1
+
+## Edit the PCB files
+All schematic and board design used [CadSoft's EAGLE program](http://www.cadsoftusa.com/download-eagle/), which is free for non-commercial use.
+
+![Eagle](images/eagle.jpg)
+
+There are two types of files:
+- `SCH` - Schematic files
+	- These files contain the logical layout for the components
+	- Electrical connections and circuit diagrams are shown here
+	- Useful reference when constructing the boards
+
+
+- `BRD` - Board layout files
+	- Show the physical layout of the components on the board
+
+Almost all of the components used for the shield come from the [Sparkfun Eagle Libraries](https://github.com/sparkfun/SparkFun-Eagle-Libraries).
+
 
 ---
 # Mounting
