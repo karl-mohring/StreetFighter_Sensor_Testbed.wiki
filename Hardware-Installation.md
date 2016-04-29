@@ -107,19 +107,23 @@ ITEAD provide instructions on how to generate and upload the files needed to fab
 
 ## PCB Components
 
-Component|Package|Quantity
----|---|---
-2K2 Ohm Resistor|1206 SMD|1
-4K7 Ohm Resistor|1206 SMD|3
-10K Ohm Resistor|1206 SMD|6
-15K Ohm Resistor|1206 SMD|1
-75K Ohm Resistor|1206 SMD|3
-10uF Capacitor|1206 SMD|5
-BSS138 Transistor|SOT23|3
-FQP30N06L MOSFET|TO220V|1
-MCP6231RT OpAmp|SOT-5|1
-3.5mm Jack|Sparkfun Audio Jack|1
-Breakaway headers| 0.1" x 40-pin|1
+Component|Package|Quantity|Subtotal|Digikey Part No.
+---|---|---|---|
+1K Ohm Resistor|1206 SMD|5|$0.5|[311-1.00KFRCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206FR-071KL/311-1.00KFRCT-ND/731334)
+2K2 Ohm Resistor|1206 SMD|1|$0.1|[311-2.2KERCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206JR-072K2L/311-2.2KERCT-ND/732186)
+4K7 Ohm Resistor|1206 SMD|19|$1.9|[311-4.7KERCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206JR-074K7L/311-4.7KERCT-ND/732242)
+15K Ohm Resistor|1206 SMD|1|$0.1|[311-15KERCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206JR-0715KL/311-15KERCT-ND/732173)
+75K Ohm Resistor|1206 SMD|3|$0.3|[311-75KERCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206JR-0775KL/311-75KERCT-ND/732285)
+0.1uF Capacitor|1206 SMD|1|$0.12|[478-1542-1-ND](http://www.digikey.com.au/product-detail/en/avx-corporation/12065C103KAT2A/478-1542-1-ND/564574)
+10uF Capacitor|1206 SMD|8|$1.68|[1276-1312-1-ND](http://www.digikey.com.au/product-detail/en/samsung-electro-mechanics-america-inc/CL31F106ZOHNNNE/1276-1312-1-ND/3889398)
+BSS138 Transistor|SOT23|8|$1.76|[BSS138CT-ND](http://www.digikey.com.au/product-detail/en/fairchild-semiconductor/BSS138/BSS138CT-ND/244294)
+FQP30N06L MOSFET|TO220V|1|$1.12|[FQP30N06L-ND](http://www.digikey.com.au/product-detail/en/fairchild-semiconductor/FQP30N06L/FQP30N06L-ND/1055122)
+Red LED|1206 SMD|4|$1.42|[160-1457-1-ND](http://www.digikey.com.au/product-detail/en/lite-on-inc/LTST-C230KRKT/160-1457-1-ND/386856)
+MCP6231RT OpAmp|SOT-5|1|$0.3|[MCP6231RT-E/OTCT-ND](http://www.digikey.com.au/product-detail/en/microchip-technology/MCP6231RT-E%2FOT/MCP6231RT-E%2FOTCT-ND/722085)
+LM1117-3.3 Regulator|SOT-223|1|$1.04|[LM1117MPX-3.3/NOPBCT-ND](http://www.digikey.com.au/product-detail/en/texas-instruments/LM1117MPX-3.3%2FNOPB/LM1117MPX-3.3%2FNOPBCT-ND/1010516)
+3.5mm Jack| Through-hole Audio Jack|1|$0.97|[CP1-3523N-ND](http://www.digikey.com.au/product-detail/en/cui-inc/SJ1-3523N/CP1-3523N-ND/738689)
+Breakaway headers| 0.1" x 40-pin|3|$2.22|[S1011EC-40-ND](http://www.digikey.com.au/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214)
+|Total|57|**$13.53**|
 
 ## Edit the PCB files
 All schematic and board design used [CadSoft's EAGLE program](http://www.cadsoftusa.com/download-eagle/), which is free for non-commercial use.
