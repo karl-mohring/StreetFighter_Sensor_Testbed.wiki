@@ -108,7 +108,7 @@ ITEAD provide instructions on how to generate and upload the files needed to fab
 ## PCB Components
 
 Component|Package|Quantity|Subtotal|Digikey Part No.
----|---|---|---|
+---|---|---|---|---
 1K Ohm Resistor|1206 SMD|5|$0.5|[311-1.00KFRCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206FR-071KL/311-1.00KFRCT-ND/731334)
 2K2 Ohm Resistor|1206 SMD|1|$0.1|[311-2.2KERCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206JR-072K2L/311-2.2KERCT-ND/732186)
 4K7 Ohm Resistor|1206 SMD|19|$1.9|[311-4.7KERCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206JR-074K7L/311-4.7KERCT-ND/732242)
@@ -123,7 +123,7 @@ MCP6231RT OpAmp|SOT-5|1|$0.3|[MCP6231RT-E/OTCT-ND](http://www.digikey.com.au/pro
 LM1117-3.3 Regulator|SOT-223|1|$1.04|[LM1117MPX-3.3/NOPBCT-ND](http://www.digikey.com.au/product-detail/en/texas-instruments/LM1117MPX-3.3%2FNOPB/LM1117MPX-3.3%2FNOPBCT-ND/1010516)
 3.5mm Jack| Through-hole Audio Jack|1|$0.97|[CP1-3523N-ND](http://www.digikey.com.au/product-detail/en/cui-inc/SJ1-3523N/CP1-3523N-ND/738689)
 Breakaway headers| 0.1" x 40-pin|3|$2.22|[S1011EC-40-ND](http://www.digikey.com.au/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214)
-|Total|57|**$13.53**|
+||Total|57|**$13.53**|
 
 ## Edit the PCB files
 All schematic and board design used [CadSoft's EAGLE program](http://www.cadsoftusa.com/download-eagle/), which is free for non-commercial use.
