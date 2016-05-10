@@ -122,8 +122,9 @@ Red LED|1206 SMD|4|$1.42|[160-1457-1-ND](http://www.digikey.com.au/product-detai
 MCP6231RT OpAmp|SOT-5|1|$0.3|[MCP6231RT-E/OTCT-ND](http://www.digikey.com.au/product-detail/en/microchip-technology/MCP6231RT-E%2FOT/MCP6231RT-E%2FOTCT-ND/722085)
 LM1117-3.3 Regulator|SOT-223|1|$1.04|[LM1117MPX-3.3/NOPBCT-ND](http://www.digikey.com.au/product-detail/en/texas-instruments/LM1117MPX-3.3%2FNOPB/LM1117MPX-3.3%2FNOPBCT-ND/1010516)
 3.5mm Jack| Through-hole Audio Jack|1|$0.97|[CP1-3523N-ND](http://www.digikey.com.au/product-detail/en/cui-inc/SJ1-3523N/CP1-3523N-ND/738689)
+XBee Headers| SMD|4|$5.92|[S5902-10-ND](http://www.digikey.com/product-detail/en/sullins-connector-solutions/NPPN101BFLD-RC/S5902-10-ND/810025)
 Breakaway headers| 0.1" x 40-pin|3|$2.22|[S1011EC-40-ND](http://www.digikey.com.au/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214)
-||Total|57|**$13.53**|
+|Total|61|**$19.45**|
 
 ## Edit the PCB files
 All schematic and board design used [CadSoft's EAGLE program](http://www.cadsoftusa.com/download-eagle/), which is free for non-commercial use.
