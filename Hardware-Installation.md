@@ -107,6 +107,8 @@ ITEAD provide instructions on how to generate and upload the files needed to fab
 
 ## PCB Components
 
+[Here's a pre-filled cart](http://www.digikey.com.au/short/3p85fr)
+
 Component|Package|Quantity|Subtotal|Digikey Part No.
 ---|---|---|---|---
 1K Ohm Resistor|1206 SMD|5|$0.5|[311-1.00KFRCT-ND](http://www.digikey.com.au/product-detail/en/yageo/RC1206FR-071KL/311-1.00KFRCT-ND/731334)
@@ -125,6 +127,7 @@ LM1117-3.3 Regulator|SOT-223|1|$1.04|[LM1117MPX-3.3/NOPBCT-ND](http://www.digike
 XBee Headers| SMD|4|$5.92|[S5902-10-ND](http://www.digikey.com/product-detail/en/sullins-connector-solutions/NPPN101BFLD-RC/S5902-10-ND/810025)
 Breakaway headers| 0.1" x 40-pin|3|$2.22|[S1011EC-40-ND](http://www.digikey.com.au/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214)
 |Total|61|**$19.45**|
+
 
 ## Edit the PCB files
 All schematic and board design used [CadSoft's EAGLE program](http://www.cadsoftusa.com/download-eagle/), which is free for non-commercial use.
